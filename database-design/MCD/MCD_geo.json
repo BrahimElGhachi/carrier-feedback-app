@@ -1,0 +1,25 @@
+{
+  "width": 318,
+  "height": 170,
+  "cx": [
+    [ "CARRIER", 42 ],
+    [ "CONCERNER", 153 ],
+    [ "FEEDBACK", 270 ],
+    [ "AUTHOR", 42 ],
+    [ "REDIGER", 153 ]
+  ],
+  "cy": [
+    [ "CARRIER", 60 ],
+    [ "CONCERNER", 60 ],
+    [ "FEEDBACK", 60 ],
+    [ "AUTHOR", 136 ],
+    [ "REDIGER", 136 ]
+  ],
+  "shift": [
+    [ "CONCERNER,CARRIER,0", 0 ],
+    [ "CONCERNER,FEEDBACK,0", 0 ],
+    [ "REDIGER,AUTHOR,0", 0 ],
+    [ "REDIGER,FEEDBACK,0", 0 ]
+  ],
+  "ratio": []
+}
