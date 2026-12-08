@@ -1,0 +1,6 @@
+CARRIER: name
+CONCERNER, 0N CARRIER, 11 FEEDBACK
+FEEDBACK: category, mbrPeriod, description, createdAt
+
+AUTHOR: fullName
+REDIGER, 0N AUTHOR, 11 FEEDBACK
