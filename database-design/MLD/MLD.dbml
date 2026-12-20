@@ -1,0 +1,19 @@
+Table CARRIER {
+  id integer [pk]
+  name varchar(100)
+}
+
+Table AUTHOR {
+  id integer [pk]
+  fullName varchar(150)
+}
+
+Table FEEDBACK {
+  id integer [pk]
+  category varchar(50)
+  mbrPeriod varchar(7)
+  description text
+  createdAt timestamp
+  carrierId integer [not null, ref: > CARRIER.id]
+  authorId integer [not null, ref: > AUTHOR.id]
+}
